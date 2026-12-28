@@ -1,5 +1,4 @@
-.obsidian/workspace*
-.obsidian/cache/
+.obsidian/
 .trash/
 .DS_Store
 /Tips.md
@@ -7,3 +6,7 @@
 /workbench/*.md
 /DEMO/
 *.mp4
+.claude/
+.codex/
+outputs/
+inputs/
